@@ -1,0 +1,29 @@
+name: Black Mirror protocol
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '27 15 * * *'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Test protocol and agent contracts
+        run: node --test network.test.mjs protocol.test.mjs
+      - name: Compare public site and repository
+        run: |
+          curl -fsS --retry 2 --max-time 20 https://mirror-network-operations.scarryhott.chatgpt.site/.well-known/agent.json > "$RUNNER_TEMP/site.json"
+          live=$(jq -er '.protocol.sha256' "$RUNNER_TEMP/site.json")
+          local_hash=$(sha256sum network.mjs | cut -d' ' -f1)
+          if [ "$live" != "$local_hash" ]; then
+            echo '::warning::Site is pinned to different protocol bytes. Review release before upgrading.'
+          else
+            echo 'Site matches network.mjs'
+          fi
