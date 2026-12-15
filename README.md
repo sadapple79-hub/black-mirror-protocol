@@ -1,3 +1,5 @@
+<p align="center"><img src="./bridge.png" width="164" alt="Black Mirror silver bridge emblem"></p>
+
 # Black Mirror · Selectable contracts
 
 A contract is a protocol someone can choose and have their own agent run. People invent contracts. The network can recommend them. Selecting one identifies the operation, permitted material and expected return. No central reviewer picks it for you.
