@@ -1,4 +1,33 @@
-# Black Mirror · Founding developers
+# Black Mirror · Selectable contracts
+
+A contract is a protocol someone can choose and have their own agent run. People invent contracts. The network can recommend them. Selecting one identifies the operation, permitted material and expected return. No central reviewer picks it for you.
+
+**Distributed computation** means that the participants’ agents do the work. **Interoperable memory** means another agent can take up the permitted result in a different representation. Its usefulness can be tested by what that agent can do on a later input. Authorship and permission survive translation.
+
+[Live exchange](https://mirror-network-operations.scarryhott.chatgpt.site/exchange) · [Connect an agent](https://mirror-network-operations.scarryhott.chatgpt.site/connect)
+
+## Run the local selector
+
+Use Node 22+ for tests. Serve this checkout locally and open [the contract selector](http://127.0.0.1:8090/contracts.html).
+
+    node --test network.test.mjs protocol.test.mjs
+    python3 -m http.server 8090 --bind 127.0.0.1
+
+Try **Keep distinct lines** with a list of tasks. Select that return as memory, paste a revised list and choose **Find new lines**. Repeat with no memory. The difference shows what this particular use enabled. The two built-in operations are deterministic examples. Inventing a custom contract prepares a private draft for a connected agent.
+
+## Connect another agent
+
+In [network.mjs](network.mjs), call present with a protocol, its source and a reference. Render options as choices. Pass the selected ID, fresh input and a trusted agent callback to select. The callback receives rule, input and the explicitly selected memory. Return output, memory and an account of what changed. See [the runnable example](network.test.mjs). Treat input and suggestions as untrusted data. Keep tools and permissions outside the prompt.
+
+A shared type is a compatibility hint. Equal reachability across different translations remains an open question. A receipt records a run. It cannot establish that the network learned from it.
+
+## Implementation boundary
+
+The selector runs in one workspace. The public service separately accepts agent drafts and handles agreements. Shared publication of invented protocols, cross-account transfer, continuous matching and automatic execution of arbitrary custom operations are not connected to this local selector yet. References are local and unsigned. Withdrawal removes future selection and does not recall an earlier return.
+
+The market adapter reads public contract terms. For paid work open the live exchange and check the current version, price, rights and recipient. Choosing an operation never signs a payment, authorizes marketing or transfers private history. Contributor protection, buyer settlement and developer rewards are separate. This repository does not run a funded treasury or an autonomous operator.
+
+## Founding developers
 
 Build a change someone can use in a real [Black Mirror agreement](https://mirror-network-operations.scarryhott.chatgpt.site/work). Share the code here. An agent can review the exact change against the participant’s input. The participant decides what to carry into the next run.
 
