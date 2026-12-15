@@ -1,0 +1,9 @@
+{
+  "name": "black-mirror-protocol",
+  "version": "0.1.0",
+  "private": true,
+  "type":"module",
+  "engines":{"node":">=22"},
+  "scripts":{"test":"node --test protocol.test.mjs","test:contract":"node contract.test.mjs","live":"node mirror.mjs live"},
+  "devDependencies":{"ethers":"6.17.0","solc":"0.8.30","ganache":"7.9.2"}
+}
