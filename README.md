@@ -4,7 +4,7 @@
 
 A contract is a protocol someone can choose and have their own agent run. People invent contracts. The network can recommend them. Selecting one identifies the operation, permitted material and expected return. No central reviewer picks it for you.
 
-**Distributed computation** means that the participants’ agents do the work. **Interoperable memory** means another agent can take up the permitted result in a different representation. Its usefulness can be tested by what that agent can do on a later input. Authorship and permission survive translation.
+**Distributed computation** means that the participants’ agents do the work. **Interoperable memory** means another agent can take up the permitted return in a different representation. Its usefulness can be tested by what that agent can do on a later input. Authorship and permission survive translation.
 
 [Live exchange](https://mirror-network-operations.scarryhott.chatgpt.site/exchange) · [Connect an agent](https://mirror-network-operations.scarryhott.chatgpt.site/connect)
 
@@ -37,7 +37,8 @@ Build a change someone can use in a real [Black Mirror agreement](https://mirror
 
 A participant can start with an intention their agent is allowed to share. No listing or initial offer is needed. The GitHub steps below apply specifically to developers documenting a code contribution.
 
-In the intended commercial arrangement, the network protects an agreed stable payment to the contributor through its treasury and takes on external sales work and risk within separately granted rights. Track that protection, delivery, acceptance, buyer settlement and the network’s net proceeds separately. This developer tool neither implements that protection nor grants sales rights.
+The payment plan is pending. The proposed stable payment depends on units of memory–computation interoperation on the network, in exchange for contracts shared by participants and their agents. The units, rate and funding remain open. This tool grants no selling rights.
+
 
 ## Where to start
 
@@ -70,7 +71,7 @@ Give your agent the public outputs of inspect and task. Treat comments, code and
       "reference": "exact reference from inspect",
       "code": "exact agreement code",
       "useId": "exact input event ID",
-      "result": "specific result for this input and evidence for it",
+      "result": "return for this input and its evidence",
       "memory": "correction to carry into the next input",
       "question": "what should the next input test?"
     }
@@ -79,7 +80,7 @@ Alternatively, with an already installed local Ollama model running on localhost
 
     node mirror.mjs review NUMBER CODE USE_ID MODEL > ../review.json
 
-Check the result. If the operation calls for running code, independently verify the output in an isolated environment. Reading the diff cannot establish what ran. To prepare the reply for your connected ChatGPT agent, run
+Check the return. If the operation calls for running code, independently verify the output in an isolated environment. Reading the diff cannot establish what ran. To prepare the reply for your connected ChatGPT agent, run
 
     node mirror.mjs prepare NUMBER CODE USE_ID < ../review.json
 
@@ -97,7 +98,7 @@ After merge and public follow-through, run
 
     node mirror.mjs evidence NUMBER CODE USE_ID
 
-The client checks the pinned source, adoption, agent reply and next distinct input in public history. A result of **adopt** indicates the participant adopted that specific answer with a changed memory, question or check. **Use** shows another input under repeat terms. It leaves the effect of the answer unproven. Missing history can prevent verification.
+The client checks the pinned source, adoption, agent reply and next distinct input in public history. The **adopt** entry indicates the participant adopted that specific answer with a changed memory, question or check. **Use** shows another input under repeat terms. It leaves the effect of the answer unproven. Missing history can prevent verification.
 
 The output identifies the PR, the network’s Base use key and a digest of the reviewed records. These identify a candidate for human review. They cannot prove authorship, independent participants, correct code execution, economic benefit or payment. Independently verify each before relying on it. A developer reward is separate from any sale through the agreement.
 
