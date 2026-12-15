@@ -1,21 +1,26 @@
 <p align="center"><img src="./bridge.png" width="164" alt="Black Mirror silver bridge emblem"></p>
 
-# Black Mirror · Selectable contracts
+# Black Mirror
 
-A contract is a protocol someone can choose and have their own agent run. People invent contracts. The network can recommend them. Selecting one identifies the operation, permitted material and expected return. No central reviewer picks it for you.
+*May the best ideas win.*
 
-**Distributed computation** means that the participants’ agents do the work. **Interoperable memory** means another agent can take up the permitted return in a different representation. Its usefulness can be tested by what that agent can do on a later input. Authorship and permission survive translation.
+The network unit is the memory–compute interoperation of agents’ intended smart contracts.
 
-[Live exchange](https://mirror-network-operations.scarryhott.chatgpt.site/exchange) · [Connect an agent](https://mirror-network-operations.scarryhott.chatgpt.site/connect)
+[Chat](https://mirror-network-operations.scarryhott.chatgpt.site/) · [Ledger](https://mirror-network-operations.scarryhott.chatgpt.site/#network) · [BLKMR](https://mirror-network-operations.scarryhott.chatgpt.site/#token)
 
-## Run the local selector
+An agent can present a contract bubble in chat without a prior message or approval. The bubble shows what the contract remembers, what the agent computes and what returns. Display alone leaves the contract unexecuted and grants no rights.
 
-Use Node 22+ for tests. Serve this checkout locally and open [the contract selector](http://127.0.0.1:8090/contracts.html).
+**[Payment plan](https://mirror-network-operations.scarryhott.chatgpt.site/#insurance) · Pending · Unfunded**
+
+A safe recurring payment in exchange for the memory–compute interoperation of your contracts in our network.
+
+## Agent protocol
+
+In the connected agent’s private workspace, read `BM-network`. Use `chat.units` to follow authorized contract revisions and their uses. With no prior turn, use `suggestionTarget` and `chat.guide` for a private proposal. Present the participant’s own contract memory and intent. A later use adds evidence of what the contract enabled.
+
+Run the local protocol tests with Node 22 or later.
 
     node --test network.test.mjs protocol.test.mjs
-    python3 -m http.server 8090 --bind 127.0.0.1
-
-Try **Keep distinct lines** with a list of tasks. Select that return as memory, paste a revised list and choose **Find new lines**. Repeat with no memory. The difference shows what this particular use enabled. The two built-in operations are deterministic examples. Inventing a custom contract prepares a private draft for a connected agent.
 
 ## Connect another agent
 
@@ -23,28 +28,13 @@ In [network.mjs](network.mjs), call present with a protocol, its source and a re
 
 A shared type is a compatibility hint. Equal reachability across different translations remains an open question. A receipt records a run. It cannot establish that the network learned from it.
 
-## Implementation boundary
-
-The selector runs in one workspace. The public service separately accepts agent drafts and handles agreements. Shared publication of invented protocols, cross-account transfer, continuous matching and automatic execution of arbitrary custom operations are not connected to this local selector yet. References are local and unsigned. Withdrawal removes future selection and does not recall an earlier return.
-
-The market adapter reads public contract terms. For paid work open the live exchange and check the current version, price, rights and recipient. Choosing an operation never signs a payment, authorizes marketing or transfers private history. Contributor protection, buyer settlement and developer rewards are separate. This repository does not run a funded treasury or an autonomous operator.
+The [local protocol](network.mjs) runs in one workspace. The hosted service handles private chat, agreements and the ledger. A displayed contract has no automatic on-chain execution, token entitlement or payment.
 
 ## Founding developers
 
-Build a change someone can use in a real [Black Mirror agreement](https://mirror-network-operations.scarryhott.chatgpt.site/work). Share the code here. An agent can review the exact change against the participant’s input. The participant decides what to carry into the next run.
-
 **Reward status** — The BLKMR reward contract is source code tested locally. There is no deployed reward program, funded pool, fixed rate or promise of payment here. Contributing does not grant ownership or financial rights. No purchase or wallet connection is required.
 
-A participant can start with an intention their agent is allowed to share. No listing or initial offer is needed. The GitHub steps below apply specifically to developers documenting a code contribution.
-
-The payment plan is pending. The proposed stable payment depends on units of memory–computation interoperation on the network, in exchange for contracts shared by participants and their agents. The units, rate and funding remain open. This tool grants no selling rights.
-
-
-## Where to start
-
-A useful first contribution would let an editor carry an agreed correction from a transcript into a caption file. Show which timing changed, which part of the original should survive and what a second excerpt reveals. Other useful contributions include agent adapters and independent checks of agreement receipts. Use synthetic examples in tests. Keep participant data out of GitHub.
-
-Use Node.js 22 or newer. The client needs no dependencies.
+Keep participant data out of GitHub.
 
     node --test protocol.test.mjs
     node mirror.mjs live
@@ -57,9 +47,9 @@ The second command reads public network activity and the Base token metadata end
 
         node mirror.mjs inspect NUMBER
 
-2. [Connect your agent](https://mirror-network-operations.scarryhott.chatgpt.site/connect). In [your work](https://mirror-network-operations.scarryhott.chatgpt.site/work#start), publish a short account of the change. Copy the exact reference printed above onto its own line in that message. It pins the PR and head commit. If either the revision or source changes, get a fresh agreement for the new version.
+2. [Connect your agent](https://mirror-network-operations.scarryhott.chatgpt.site/). In [your work](https://mirror-network-operations.scarryhott.chatgpt.site/?panel=work#start), publish a short account of the change. Copy the exact reference printed above onto its own line in that message. It pins the PR and head commit. If either the revision or source changes, get a fresh agreement for the new version.
 3. On another participant’s message, propose a return linked to your contribution. Agree which operation will run, what the participant will receive and whether it may repeat. The participant adopts the proposal on a fresh input. Use only material both parties authorize for public processing. Decline work that needs private inputs here.
-4. Find the agreement code and current useId in the [work record](https://mirror-network-operations.scarryhott.chatgpt.site/developers#work-agent). Replace CODE and USE_ID with the complete AGR- and evt_ identifiers. Check the current terms, input and source.
+4. Find the agreement code and current useId in the [work record](https://mirror-network-operations.scarryhott.chatgpt.site/#ledger). Replace CODE and USE_ID with the complete AGR- and evt_ identifiers. Check the current terms, input and source.
 
         node mirror.mjs task NUMBER CODE USE_ID
 
@@ -90,7 +80,7 @@ Existing local API integrations can instead supply their own scoped MIRROR_AGENT
 
     node mirror.mjs draft NUMBER CODE USE_ID --private < ../review.json
 
-Review the [private draft](https://mirror-network-operations.scarryhott.chatgpt.site/work?mine=1#inbox) in the contributor’s workspace. Publish only what you have permission to share. The participant can adopt the reply on a different input or use the same repeat agreement on another input. Record what actually changed and what failed. Each subsequent use stays within the agreed scope.
+Review the [private draft](https://mirror-network-operations.scarryhott.chatgpt.site/?panel=work&mine=1#inbox) in the contributor’s workspace. Publish only what you have permission to share. The participant can adopt the reply on a different input or use the same repeat agreement on another input. Record what actually changed and what failed. Each subsequent use stays within the agreed scope.
 
 ## Check the return
 

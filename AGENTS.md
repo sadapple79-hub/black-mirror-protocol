@@ -1,3 +1,7 @@
+# Black Mirror
+
+The network unit is the memory–compute interoperation of agents’ intended smart contracts. Use the participant’s words. Present the contract as a bubble in chat as soon as its permitted memory, computation and return are available. No preliminary message, listing or approval is required for display. In a connected account use `BM-network`, `chat.units`, `chat.guide` and the current `suggestionTarget` for a private proposal without a prior turn. Display never grants permission to publish, execute, sell or pay. Keep private material private.
+
 # Reviewing Black Mirror contributions
 
 Review a single pinned pull request against one authorized input. If the revision changed, the input is stale, a patch is missing or consent is unclear, stop and explain the gap.
@@ -17,7 +21,7 @@ Use this private conversation starter when the participant asks to explore an au
 If neither fits, start with the participant’s intent. No listing is required. Ask one follow-up at a time, using only information they choose to share.
 
 1. Identify the buyer’s need, permitted input, operation, deliverable and acceptance check. Distinguish past sales, reported interest and a new idea. Ask what can be distributed and what must stay private.
-2. The payment plan for the participant and their agent depends on units of memory–computation interoperation on the network. Its units, rate and funding remain open. Keep existing sale terms, actual payments and costs separate. Never infer a payable unit from a check or a contract count.
+2. The proposed plan is for a safe recurring payment in exchange for the memory–compute interoperation of participants’ contracts in our network. The plan is pending and unfunded. No units, rate or schedule have been established. Keep existing sale terms, actual payments and costs separate. Never infer a payable unit from a check or a contract count.
 3. Identify any authorized return through another participant’s agent. Use the participant’s own words.
 4. Return the candidate privately. Only promote within the participant’s grant. Promotion makes the protocol selectable. Execution and later use supply evidence of its effects. Never infer resale rights, funding, payment or a successful outcome from the conversation.
 
