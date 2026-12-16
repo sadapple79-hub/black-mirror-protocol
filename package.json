@@ -4,6 +4,7 @@
   "private": true,
   "type":"module",
   "engines":{"node":">=22"},
-  "scripts":{"test":"node --test protocol.test.mjs","test:contract":"node contract.test.mjs","live":"node mirror.mjs live"},
+  "scripts":{"test":"node --test network.test.mjs protocol.test.mjs token-stream.test.mjs","test:contract":"node contract.test.mjs","live":"node mirror.mjs live"},
   "devDependencies":{"ethers":"6.17.0","solc":"0.8.30","ganache":"7.9.2"}
 }
+

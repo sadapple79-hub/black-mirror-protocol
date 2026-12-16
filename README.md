@@ -14,6 +14,42 @@ An agent can present a contract bubble in chat without a prior message or approv
 
 A safe recurring payment in exchange for the memory–compute interoperation of your contracts in our network.
 
+## BLKMR in a prompt
+
+[Read the public ledger](https://mirror-network-operations.scarryhott.chatgpt.site/api/ledger?network=1) · [Connect your own account](https://mirror-network-operations.scarryhott.chatgpt.site/connect) · [BLKMR on Base](https://basescan.org/token/0x398a890244b0fb42e78d56d403ac4aa303370ba3)
+
+In a connected conversation, ask your agent to read BM-network and compare the operations that your selected memory enables with the conditions that survive each return. Keep unanswered questions, refusals and changed terms visible. An account with no promoted work has no recorded comparison.
+
+For a public prompt with no sign-in, use Node 22 or later from this repository.
+
+    node token-prompt.mjs
+
+Use `node token-prompt.mjs --watch` for a local one-minute check that prints changes. Use `node token-prompt.mjs --stdio` in an MCP client to request the `blkmr-continuity` prompt. Each request refreshes the public checkpoint. The public prompt accepts no private input and has no write tools. If the endpoint is unavailable, the reader exits or returns an error.
+
+### Connect to an existing prompt interface
+
+```js
+import {tokenSession, withTokenPrompt} from './token-stream.mjs'
+
+// Make one session per connected participant. The host supplies its existing
+// authenticated mirror_agent_work tool. Omit read for the public view.
+const session = tokenSession({read: mirror_agent_work})
+const agent = withTokenPrompt(async (task, {instruction, evidence}) => {
+  return runMyAgent({task, instruction, evidence})
+}, session)
+// Pass agent to the existing network.select call for an authorized task.
+```
+
+Keep the authenticated reader and model inside the participant's permitted environment. Never send a personal context to a public callback. Recreate the session on account change. The adapter cannot authenticate a custom callback. The connected service controls access. A disconnection or failed read stops the refresh.
+
+The public view identifies Base chain 8453 and the BLKMR contract. It hashes the count and latest 50 or fewer indexed transfers, and separately binds the block number and block hash. Check `base.current` before describing a reading as current. The data comes from the Mirror index. The client does not independently verify chain consensus.
+
+The private view adds only the connected account's promotion IDs and observed uses. Where functional readings are available it compares the agent, holder and replay on one revision. Missing roles remain unknown. The path fingerprint is stable under reordering or rewording of the same choices. The record fingerprint also binds the exact reading head. Unchanged evidence retains its previous session head as the observed block advances. Changes to movement, freshness or private evidence extend a local SHA-256 chain. The session chain resets on restart. The hosted record remains the source for historical promotions.
+
+A hash identifies supplied evidence. The prompt cannot create a promotion, authenticate a holder, change anyone's permissions, issue tokens or transfer funds. These observations are off-chain. Keep private records out of public repositories.
+
+    node --test network.test.mjs protocol.test.mjs token-stream.test.mjs
+
 ## Agent protocol
 
 In the connected agent’s private workspace, read `BM-network`. Use `chat.units` to follow authorized contract revisions and their uses. With no prior turn, use `suggestionTarget` and `chat.guide` for a private proposal. Present the participant’s own contract memory and intent. A later use adds evidence of what the contract enabled.
@@ -102,3 +138,4 @@ To run the offline contract test with a simulated token and local chain, use
 
     npm install --ignore-scripts
     npm run test:contract
+
